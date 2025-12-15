@@ -1,0 +1,89 @@
+# ==============================
+# Python
+# ==============================
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pyc
+
+# Virtual environments
+venv/
+.env/
+.envrc/
+
+# ==============================
+# Ultralytics / YOLO
+# ==============================
+yolov8n.pt
+yolov8s.pt
+yolov8m.pt
+yolov8l.pt
+yolov8x.pt
+
+# YOLO runs / outputs
+runs/
+datasets/
+
+# ==============================
+# Logs & temp files
+# ==============================
+*.log
+*.tmp
+*.temp
+
+# ==============================
+# macOS system files
+# ==============================
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# ==============================
+# VS Code / IDE
+# ==============================
+.vscode/
+.idea/
+*.iml
+
+# ==============================
+# OpenCV outputs
+# ==============================
+*.avi
+*.mp4
+*.mov
+output/
+outputs/
+
+# ==============================
+# Jupyter (if used)
+# ==============================
+.ipynb_checkpoints/
+
+# ==============================
+# Build / distribution
+# ==============================
+build/
+dist/
+*.egg-info/
+
+# ==============================
+# Coverage / testing
+# ==============================
+.coverage
+htmlcov/
+.pytest_cache/
+
+# ==============================
+# OS / Misc
+# ==============================
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# ==============================
+# Secrets (just in case)
+# ==============================
+*.env
+*.key
+*.pem
